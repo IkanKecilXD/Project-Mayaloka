@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Layanan - Mayaloka Digital</title>
+    <link rel="Icon" href="Logo mayaloka digital.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Gudea:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Style khusus halaman paket */
+        body {
+            background: #ffffff;
+            color: #222;
+            font-family: 'Gudea', sans-serif;
+        }
+
+        .paket-header {
+            text-align: center;
+            padding: 80px 20px 40px;
+            background: #f5f5f5;
+        }
+
+        .paket-header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .paket-header p {
+            font-size: 18px;
+            opacity: .8;
+        }
+
+        .paket-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 0;
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+
+        .paket-box {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: .3s ease;
+
+            /* ===== PERUBAHAN INI MEMBUAT TOMBOL SEJAJAR ===== */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            /* ================================================= */
+        }
+
+        .paket-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .paket-box h2 {
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .harga {
+            font-size: 32px;
+            color: #0077ff;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .fitur-list {
+            margin: 0 0 20px;
+        }
+
+        .fitur-list li {
+            margin-bottom: 8px;
+            list-style: "✔ ";
+        }
+
+        .btn-order {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0077ff;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+            /* Perubahan: Atur agar tombol selalu berada di baris baru */
+            margin-top: auto; 
+            text-align: center ;
+        }
+        
+
+        .btn-order:hover {
+            background: #005ad1;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .back-home a {
+            color: #0077ff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .back-home a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="paket-header">
+        <h1>Detail Paket Layanan</h1>
+        <p>Temukan paket terbaik untuk kebutuhan bisnis dan pengembangan website Anda.</p>
+    </section>
+
+    <div class="paket-container">
+
+        <div class="paket-box fade-in">
+            <h2>Paket Basic</h2>
+            <p class="harga">Rp 3,500,000</p>
+
+            <ul class="fitur-list">
+                <li>Landing Page 1 Halaman</li>
+                <li>Desain Mobile Responsive</li>
+                <li>1x Revisi</li>
+                <li>Free Hosting 1 Bulan</li>
+                <li>Free Domain .my.id</li>
+                <li>Submit to Google Sitemap.</li>
+            </ul>
+
+            <a href="https://wa.me/628000000000" target="_blank" class="btn-order">Pesan Paket Basic</a>
+        </div>
+
+        <div class="paket-box fade-in">
+            <h2>Paket Standard</h2>
+            <p class="harga">Rp 4,600,000</p>
+
+            <ul class="fitur-list">
+                <li>Landing Page Profesional</li>
+                <li>SEO Dasar</li>
+                <li>Desain Eksklusif</li>
+                <li>3x Revisi</li>
+                <li>Free Domain .com</li>
+                <li>Free Hosting 3 Bulan</li>
+                <li>Submit Google Webmaster tools.</li>
+                
+            </ul>
+
+            <a href="https://wa.me/628000000000" target="_blank" class="btn-order">Pesan Paket Standard</a>
+        </div>
+
+        <div class="paket-box fade-in">
+            <h2>Paket Premium</h2>
+            <p class="harga">Rp 5,400,000</p>
+
+            <ul class="fitur-list">
+                <li>Website Full Custom</li>
+                <li>SEO Professional</li>
+                <li>Keamanan SSL</li>
+                <li>Support 24 Jam</li>
+                <li>Revisi Tak Terbatas</li>
+                <li>Free Domain .com</li>
+                <li>Free Hosting 1 Tahun</li>
+            </ul>
+
+            <a href="https://wa.me/628000000000" target="_blank" class="btn-order">Pesan Paket Premium</a>
+        </div>
+
+    </div>
+
+    <div class="back-home">
+        <a href="index.html">← Kembali ke Beranda</a>
+    </div>
+
+</body>
+</html>
